@@ -1,0 +1,38 @@
+{
+  "project": "devtools",
+  "sha": "1ae223161a4e9cec574ce0ef4755a7247fdece53",
+  "short_sha": "1ae223161a",
+  "committed_at": "2026-11-28T15:31:07Z",
+  "message": "chore(deps-dev): bump the python group with 2 updates (#10)",
+  "commit_url": "https://github.com/jmerhar/devtools/commit/1ae223161a4e9cec574ce0ef4755a7247fdece53",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.2%"
+      }
+    },
+    {
+      "name": "Shell (bats under kcov)",
+      "path": "shell",
+      "metrics": {
+        "line": "98.8%"
+      }
+    },
+    {
+      "name": "Python (pytest)",
+      "path": "python",
+      "metrics": {
+        "line": "99.3%"
+      }
+    },
+    {
+      "name": "frontend-config (JavaScript)",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
