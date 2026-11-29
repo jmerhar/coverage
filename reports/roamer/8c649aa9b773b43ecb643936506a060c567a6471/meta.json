@@ -1,0 +1,32 @@
+{
+  "project": "roamer",
+  "sha": "8c649aa9b773b43ecb643936506a060c567a6471",
+  "short_sha": "8c649aa9b7",
+  "committed_at": "2026-11-29T18:48:10Z",
+  "message": "chore: group Dependabot's widened version ranges with the other updates",
+  "commit_url": "https://github.com/jmerhar/roamer/commit/8c649aa9b773b43ecb643936506a060c567a6471",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.5%"
+      }
+    },
+    {
+      "name": "App (Kotlin)",
+      "path": "app",
+      "metrics": {
+        "line": "99.2%",
+        "branch": "100.0%",
+        "instruction": "99.4%"
+      }
+    },
+    {
+      "name": "Release script (bash)",
+      "path": "scripts",
+      "metrics": {
+        "line": "97.4%"
+      }
+    }
+  ]
+}
