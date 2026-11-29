@@ -1,0 +1,25 @@
+{
+  "project": "google-country",
+  "sha": "d6517ac538438783b73763342530063ea4121f46",
+  "short_sha": "d6517ac538",
+  "committed_at": "2026-11-29T18:48:19Z",
+  "message": "chore: group Dependabot's widened version ranges with the other updates",
+  "commit_url": "https://github.com/jmerhar/google-country/commit/d6517ac538438783b73763342530063ea4121f46",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "96.6%"
+      }
+    },
+    {
+      "name": "Extension (TypeScript)",
+      "path": "extension",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "96.6%"
+      }
+    }
+  ]
+}
