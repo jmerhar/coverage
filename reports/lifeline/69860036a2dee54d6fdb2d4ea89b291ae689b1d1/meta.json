@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "69860036a2dee54d6fdb2d4ea89b291ae689b1d1",
+  "short_sha": "69860036a2",
+  "committed_at": "2026-11-29T15:34:06Z",
+  "message": "build(deps): update apprise requirement in /backend (#22)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/69860036a2dee54d6fdb2d4ea89b291ae689b1d1",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
