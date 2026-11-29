@@ -1,0 +1,38 @@
+{
+  "project": "devtools",
+  "sha": "d2360aa33eed5451c8ee12f54e5ed199c37eefc6",
+  "short_sha": "d2360aa33e",
+  "committed_at": "2026-11-29T23:48:17Z",
+  "message": "feat: build each platform of an image on its own native runner",
+  "commit_url": "https://github.com/jmerhar/devtools/commit/d2360aa33eed5451c8ee12f54e5ed199c37eefc6",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.2%"
+      }
+    },
+    {
+      "name": "Shell (bats under kcov)",
+      "path": "shell",
+      "metrics": {
+        "line": "98.8%"
+      }
+    },
+    {
+      "name": "Python (pytest)",
+      "path": "python",
+      "metrics": {
+        "line": "99.4%"
+      }
+    },
+    {
+      "name": "frontend-config (JavaScript)",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
