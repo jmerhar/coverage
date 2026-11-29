@@ -1,0 +1,25 @@
+{
+  "project": "imt-calculator",
+  "sha": "a6f819dff6f17c4fda7662e0265f65ebebe8e278",
+  "short_sha": "a6f819dff6",
+  "committed_at": "2026-11-29T18:48:26Z",
+  "message": "chore: group Dependabot's widened version ranges with the other updates",
+  "commit_url": "https://github.com/jmerhar/imt-calculator/commit/a6f819dff6f17c4fda7662e0265f65ebebe8e278",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.5%",
+        "branch": "90.6%"
+      }
+    },
+    {
+      "name": "App (TypeScript)",
+      "path": "app",
+      "metrics": {
+        "line": "98.5%",
+        "branch": "90.6%"
+      }
+    }
+  ]
+}
