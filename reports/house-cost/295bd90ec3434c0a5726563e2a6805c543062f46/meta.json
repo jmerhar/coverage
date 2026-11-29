@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "295bd90ec3434c0a5726563e2a6805c543062f46",
+  "short_sha": "295bd90ec3",
+  "committed_at": "2026-11-29T18:49:57Z",
+  "message": "chore: group Dependabot's widened version ranges with the other updates",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/295bd90ec3434c0a5726563e2a6805c543062f46",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.1%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.6%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "84.8%"
+      }
+    }
+  ]
+}
