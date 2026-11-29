@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "7a5324076ec1ce58d8615aa57f4d7567af041acd",
+  "short_sha": "7a5324076e",
+  "committed_at": "2026-11-29T22:18:20Z",
+  "message": "build(deps-dev): update pytest-asyncio requirement in /backend (#3)",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/7a5324076ec1ce58d8615aa57f4d7567af041acd",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
