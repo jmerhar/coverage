@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "f8408998a06590beb05a2cd537f3f6380def4f06",
+  "short_sha": "f8408998a0",
+  "committed_at": "2026-11-29T11:49:46Z",
+  "message": "docs: add a feature request form",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/f8408998a06590beb05a2cd537f3f6380def4f06",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
