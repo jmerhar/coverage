@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "ed1c7b3cbfcca133b38f19fcc2821b6cfbfc58d0",
+  "short_sha": "ed1c7b3cbf",
+  "committed_at": "2026-11-29T22:55:59Z",
+  "message": "chore(release): 0.1.0",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/ed1c7b3cbfcca133b38f19fcc2821b6cfbfc58d0",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
