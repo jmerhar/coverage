@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "8e4521655022d5fd914b5307f4a9b5aacbd25a98",
+  "short_sha": "8e45216550",
+  "committed_at": "2026-11-29T18:48:32Z",
+  "message": "chore: group Dependabot's widened version ranges with the other updates",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/8e4521655022d5fd914b5307f4a9b5aacbd25a98",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
