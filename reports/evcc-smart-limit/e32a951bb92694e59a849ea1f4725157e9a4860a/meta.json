@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "e32a951bb92694e59a849ea1f4725157e9a4860a",
+  "short_sha": "e32a951bb9",
+  "committed_at": "2026-11-29T11:48:17Z",
+  "message": "docs: link the announcement thread from the issue chooser",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/e32a951bb92694e59a849ea1f4725157e9a4860a",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
