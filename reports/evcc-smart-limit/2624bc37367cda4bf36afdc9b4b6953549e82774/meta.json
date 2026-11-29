@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "2624bc37367cda4bf36afdc9b4b6953549e82774",
+  "short_sha": "2624bc3736",
+  "committed_at": "2026-11-29T11:34:56Z",
+  "message": "feat: log the changes evcc shows between looks",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/2624bc37367cda4bf36afdc9b4b6953549e82774",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
