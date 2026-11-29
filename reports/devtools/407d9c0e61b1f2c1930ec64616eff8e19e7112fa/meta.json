@@ -1,0 +1,38 @@
+{
+  "project": "devtools",
+  "sha": "407d9c0e61b1f2c1930ec64616eff8e19e7112fa",
+  "short_sha": "407d9c0e61",
+  "committed_at": "2026-11-29T18:43:54Z",
+  "message": "fix: group Dependabot's widened version ranges with the other updates",
+  "commit_url": "https://github.com/jmerhar/devtools/commit/407d9c0e61b1f2c1930ec64616eff8e19e7112fa",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.2%"
+      }
+    },
+    {
+      "name": "Shell (bats under kcov)",
+      "path": "shell",
+      "metrics": {
+        "line": "98.8%"
+      }
+    },
+    {
+      "name": "Python (pytest)",
+      "path": "python",
+      "metrics": {
+        "line": "99.4%"
+      }
+    },
+    {
+      "name": "frontend-config (JavaScript)",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
