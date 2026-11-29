@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "0bf4b7b0facd266aa40b4b80f55dcfe68f9ff49b",
+  "short_sha": "0bf4b7b0fa",
+  "committed_at": "2026-11-29T23:28:42Z",
+  "message": "feat: log which plug each device switches at start",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/0bf4b7b0facd266aa40b4b80f55dcfe68f9ff49b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
