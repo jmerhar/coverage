@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "7acf13e018313dcb98fe5708ab7a8a368183558c",
+  "short_sha": "7acf13e018",
+  "committed_at": "2026-11-29T18:49:23Z",
+  "message": "chore: group Dependabot's widened version ranges with the other updates",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/7acf13e018313dcb98fe5708ab7a8a368183558c",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
