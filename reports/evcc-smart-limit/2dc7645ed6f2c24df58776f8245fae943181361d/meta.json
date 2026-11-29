@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "2dc7645ed6f2c24df58776f8245fae943181361d",
+  "short_sha": "2dc7645ed6",
+  "committed_at": "2026-11-29T11:05:37Z",
+  "message": "feat: keep the service's own log in the data volume",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/2dc7645ed6f2c24df58776f8245fae943181361d",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
