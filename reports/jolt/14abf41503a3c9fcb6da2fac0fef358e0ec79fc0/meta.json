@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "14abf41503a3c9fcb6da2fac0fef358e0ec79fc0",
+  "short_sha": "14abf41503",
+  "committed_at": "2026-11-29T22:12:33Z",
+  "message": "build(deps-dev): update pytest requirement in /backend (#1)",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/14abf41503a3c9fcb6da2fac0fef358e0ec79fc0",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
