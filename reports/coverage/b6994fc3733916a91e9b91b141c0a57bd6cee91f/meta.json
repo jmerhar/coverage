@@ -1,0 +1,30 @@
+{
+  "project": "coverage",
+  "sha": "b6994fc3733916a91e9b91b141c0a57bd6cee91f",
+  "short_sha": "b6994fc373",
+  "committed_at": "2026-11-29T18:47:24Z",
+  "message": "chore: group Dependabot's widened version ranges with the other updates",
+  "commit_url": "https://github.com/jmerhar/coverage/commit/b6994fc3733916a91e9b91b141c0a57bd6cee91f",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.1%"
+      }
+    },
+    {
+      "name": "Tooling (Python)",
+      "path": "python",
+      "metrics": {
+        "line": "99.4%"
+      }
+    },
+    {
+      "name": "Tooling (shell)",
+      "path": "shell",
+      "metrics": {
+        "line": "96.0%"
+      }
+    }
+  ]
+}
