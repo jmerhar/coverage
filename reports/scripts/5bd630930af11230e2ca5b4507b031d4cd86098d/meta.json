@@ -1,0 +1,23 @@
+{
+  "project": "scripts",
+  "sha": "5bd630930af11230e2ca5b4507b031d4cd86098d",
+  "short_sha": "5bd630930a",
+  "committed_at": "2026-11-29T18:55:20Z",
+  "message": "chore: group Dependabot's widened version ranges with the other updates",
+  "commit_url": "https://github.com/jmerhar/scripts/commit/5bd630930af11230e2ca5b4507b031d4cd86098d",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "94.9%"
+      }
+    },
+    {
+      "name": "Shell scripts (bash)",
+      "path": "scripts",
+      "metrics": {
+        "line": "94.9%"
+      }
+    }
+  ]
+}
