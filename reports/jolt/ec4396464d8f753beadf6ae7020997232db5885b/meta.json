@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "ec4396464d8f753beadf6ae7020997232db5885b",
+  "short_sha": "ec4396464d",
+  "committed_at": "2026-11-29T22:38:51Z",
+  "message": "docs: describe stop handling, the cycle lock and what jolt must not cycle",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/ec4396464d8f753beadf6ae7020997232db5885b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
