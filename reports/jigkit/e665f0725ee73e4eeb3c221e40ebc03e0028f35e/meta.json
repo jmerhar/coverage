@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "e665f0725ee73e4eeb3c221e40ebc03e0028f35e",
+  "short_sha": "e665f0725e",
+  "committed_at": "2026-11-29T18:52:32Z",
+  "message": "chore: the template takes devtools 1.8.1's dependabot.yml",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/e665f0725ee73e4eeb3c221e40ebc03e0028f35e",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.3%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
