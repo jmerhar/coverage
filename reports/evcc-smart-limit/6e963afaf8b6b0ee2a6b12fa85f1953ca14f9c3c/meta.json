@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "6e963afaf8b6b0ee2a6b12fa85f1953ca14f9c3c",
+  "short_sha": "6e963afaf8",
+  "committed_at": "2026-11-29T15:14:15Z",
+  "message": "Merge pull request #2 from jmerhar/plug-in-reminders",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/6e963afaf8b6b0ee2a6b12fa85f1953ca14f9c3c",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
