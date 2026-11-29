@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "d94a388ff2b312d0d21555f6a1010a1dcf2aaf60",
+  "short_sha": "d94a388ff2",
+  "committed_at": "2026-11-29T22:12:26Z",
+  "message": "build(deps): bump jigkit from 0.21.0 to 0.22.0 in /backend (#2)",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/d94a388ff2b312d0d21555f6a1010a1dcf2aaf60",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
