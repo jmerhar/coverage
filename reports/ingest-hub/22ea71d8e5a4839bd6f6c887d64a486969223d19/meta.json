@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "22ea71d8e5a4839bd6f6c887d64a486969223d19",
+  "short_sha": "22ea71d8e5",
+  "committed_at": "2026-11-29T23:21:58Z",
+  "message": "feat: let a source have its own failing threshold",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/22ea71d8e5a4839bd6f6c887d64a486969223d19",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
