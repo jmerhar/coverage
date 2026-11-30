@@ -1,0 +1,25 @@
+{
+  "project": "evcc-battery-planner",
+  "sha": "e1ef7e2f8b7ed6175aa7c039f11c0db159b105e4",
+  "short_sha": "e1ef7e2f8b",
+  "committed_at": "2026-11-30T19:10:49Z",
+  "message": "build(deps): bump jigkit from 0.21.0 to 0.22.0 in /backend (#1)",
+  "commit_url": "https://github.com/jmerhar/evcc-battery-planner/commit/e1ef7e2f8b7ed6175aa7c039f11c0db159b105e4",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.5%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.5%",
+        "branch": "98.3%"
+      }
+    }
+  ]
+}
