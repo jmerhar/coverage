@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "cead3ee7c2eb49dec507e2b402ffc8a27954bf89",
+  "short_sha": "cead3ee7c2",
+  "committed_at": "2026-11-30T23:09:53Z",
+  "message": "fix: report failures the scheduler sees, keep reading while batches are refused, follow devices that move, and reject malformed fields",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/cead3ee7c2eb49dec507e2b402ffc8a27954bf89",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
