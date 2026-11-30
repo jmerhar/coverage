@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "04e386ecdda792be6f13878d157a5fd1af6ef06b",
+  "short_sha": "04e386ecdd",
+  "committed_at": "2026-11-30T23:02:03Z",
+  "message": "fix: integrate energy from plugs only, and read other categories without it",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/04e386ecdda792be6f13878d157a5fd1af6ef06b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "99.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "99.6%"
+      }
+    }
+  ]
+}
