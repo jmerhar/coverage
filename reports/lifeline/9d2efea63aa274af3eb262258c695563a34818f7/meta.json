@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "9d2efea63aa274af3eb262258c695563a34818f7",
+  "short_sha": "9d2efea63a",
+  "committed_at": "2026-11-30T19:13:07Z",
+  "message": "build(deps): update httpx requirement in /backend (#25)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/9d2efea63aa274af3eb262258c695563a34818f7",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
