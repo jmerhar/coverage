@@ -1,0 +1,23 @@
+{
+  "project": "tuya-discovery",
+  "sha": "0ca594e98bf6ca610a2deabe0bf072d2be5792ae",
+  "short_sha": "0ca594e98b",
+  "committed_at": "2026-11-30T22:49:51Z",
+  "message": "chore(release): 0.1.1",
+  "commit_url": "https://github.com/jmerhar/tuya-discovery/commit/0ca594e98bf6ca610a2deabe0bf072d2be5792ae",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%"
+      }
+    },
+    {
+      "name": "Tests (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%"
+      }
+    }
+  ]
+}
