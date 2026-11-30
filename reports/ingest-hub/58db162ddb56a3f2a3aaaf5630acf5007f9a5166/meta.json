@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "58db162ddb56a3f2a3aaaf5630acf5007f9a5166",
+  "short_sha": "58db162ddb",
+  "committed_at": "2026-11-30T23:00:09Z",
+  "message": "docs: describe the local Tuya source, its addresses, energy and problems",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/58db162ddb56a3f2a3aaaf5630acf5007f9a5166",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "99.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "99.5%"
+      }
+    }
+  ]
+}
