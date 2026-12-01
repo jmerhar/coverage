@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "6d61e2a6f7baf17a97fa2ad0bd71983d27ad72ec",
+  "short_sha": "6d61e2a6f7",
+  "committed_at": "2026-12-01T13:25:17Z",
+  "message": "fix: keep open alerts across restarts, so a restart still sends the recovery message",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/6d61e2a6f7baf17a97fa2ad0bd71983d27ad72ec",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
