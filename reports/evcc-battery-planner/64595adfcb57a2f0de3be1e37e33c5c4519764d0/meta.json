@@ -1,0 +1,25 @@
+{
+  "project": "evcc-battery-planner",
+  "sha": "64595adfcb57a2f0de3be1e37e33c5c4519764d0",
+  "short_sha": "64595adfcb",
+  "committed_at": "2026-12-01T16:35:22Z",
+  "message": "docs: describe evcc's external-mode expiry after evcc#36740",
+  "commit_url": "https://github.com/jmerhar/evcc-battery-planner/commit/64595adfcb57a2f0de3be1e37e33c5c4519764d0",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.5%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.5%",
+        "branch": "98.3%"
+      }
+    }
+  ]
+}
