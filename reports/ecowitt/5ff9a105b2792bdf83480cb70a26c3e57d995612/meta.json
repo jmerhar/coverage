@@ -1,0 +1,57 @@
+{
+  "project": "ecowitt",
+  "sha": "5ff9a105b2792bdf83480cb70a26c3e57d995612",
+  "short_sha": "5ff9a105b2",
+  "committed_at": "2026-12-01T12:30:12Z",
+  "message": "docs: drop the shower alert's unverified 30-minute hold from its description",
+  "commit_url": "https://github.com/jmerhar/ecowitt/commit/5ff9a105b2792bdf83480cb70a26c3e57d995612",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "96.5%"
+      }
+    },
+    {
+      "name": "Core (Python)",
+      "path": "core",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Collector (Python)",
+      "path": "collector",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Dashboard API (Python)",
+      "path": "dashboard",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Dashboard pages (TypeScript)",
+      "path": "web",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "92.0%"
+      }
+    },
+    {
+      "name": "Collector page scripts (JavaScript)",
+      "path": "pages",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
