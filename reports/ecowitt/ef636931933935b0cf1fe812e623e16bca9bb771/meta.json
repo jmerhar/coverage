@@ -1,0 +1,57 @@
+{
+  "project": "ecowitt",
+  "sha": "ef636931933935b0cf1fe812e623e16bca9bb771",
+  "short_sha": "ef63693193",
+  "committed_at": "2026-12-01T21:09:09Z",
+  "message": "chore(release): 3.7.0",
+  "commit_url": "https://github.com/jmerhar/ecowitt/commit/ef636931933935b0cf1fe812e623e16bca9bb771",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.6%",
+        "branch": "96.3%"
+      }
+    },
+    {
+      "name": "Core (Python)",
+      "path": "core",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Collector (Python)",
+      "path": "collector",
+      "metrics": {
+        "line": "99.2%",
+        "branch": "98.6%"
+      }
+    },
+    {
+      "name": "Dashboard API (Python)",
+      "path": "dashboard",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Dashboard pages (TypeScript)",
+      "path": "web",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "92.0%"
+      }
+    },
+    {
+      "name": "Collector page scripts (JavaScript)",
+      "path": "pages",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
