@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "17ad642ede04621ea48ea4af720351756855f441",
+  "short_sha": "17ad642ede",
+  "committed_at": "2026-12-01T10:16:06Z",
+  "message": "fix: try the other protocol versions when the announced one does not answer",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/17ad642ede04621ea48ea4af720351756855f441",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
