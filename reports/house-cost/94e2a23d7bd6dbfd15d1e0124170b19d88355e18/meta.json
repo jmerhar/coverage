@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "94e2a23d7bd6dbfd15d1e0124170b19d88355e18",
+  "short_sha": "94e2a23d7b",
+  "committed_at": "2026-12-01T18:38:31Z",
+  "message": "Merge remote-tracking branch 'origin/main'",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/94e2a23d7bd6dbfd15d1e0124170b19d88355e18",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.2%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.6%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "84.8%"
+      }
+    }
+  ]
+}
