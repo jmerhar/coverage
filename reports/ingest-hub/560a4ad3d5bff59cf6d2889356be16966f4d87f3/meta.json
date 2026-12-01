@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "560a4ad3d5bff59cf6d2889356be16966f4d87f3",
+  "short_sha": "560a4ad3d5",
+  "committed_at": "2026-12-01T11:34:53Z",
+  "message": "feat: let the local Tuya source leave out devices it should not read",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/560a4ad3d5bff59cf6d2889356be16966f4d87f3",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
