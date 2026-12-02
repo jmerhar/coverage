@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "1edd2869ebd27afc3d4743b4c4701d09f6dba4fc",
+  "short_sha": "1edd2869eb",
+  "committed_at": "2026-12-02T16:00:39Z",
+  "message": "chore: take the Python version from .python-version via devtools",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/1edd2869ebd27afc3d4743b4c4701d09f6dba4fc",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
