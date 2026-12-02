@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "ed8e1dab92d92550049dc28b4ae551015cadce0b",
+  "short_sha": "ed8e1dab92",
+  "committed_at": "2026-12-02T19:26:56Z",
+  "message": "fix: pin setup-uv to a version it publishes; it has no major tag",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/ed8e1dab92d92550049dc28b4ae551015cadce0b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.3%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
