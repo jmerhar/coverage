@@ -1,0 +1,23 @@
+{
+  "project": "tuya-discovery",
+  "sha": "3dba3f9712ea5f2c5e8b12b7ec9acea74b5b04ee",
+  "short_sha": "3dba3f9712",
+  "committed_at": "2026-12-02T16:05:50Z",
+  "message": "chore: take the Python version from .python-version via devtools",
+  "commit_url": "https://github.com/jmerhar/tuya-discovery/commit/3dba3f9712ea5f2c5e8b12b7ec9acea74b5b04ee",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%"
+      }
+    },
+    {
+      "name": "Tests (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%"
+      }
+    }
+  ]
+}
