@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "22c5b6d813de29ef014acb19b9264ed99d60e367",
+  "short_sha": "22c5b6d813",
+  "committed_at": "2026-12-02T19:15:44Z",
+  "message": "chore: the template takes its Python version from .python-version via devtools",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/22c5b6d813de29ef014acb19b9264ed99d60e367",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.3%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
