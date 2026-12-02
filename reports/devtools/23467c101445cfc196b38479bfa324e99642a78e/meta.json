@@ -1,0 +1,38 @@
+{
+  "project": "devtools",
+  "sha": "23467c101445cfc196b38479bfa324e99642a78e",
+  "short_sha": "23467c1014",
+  "committed_at": "2026-12-02T15:43:31Z",
+  "message": "test: write the Homebrew-backed virtualenv's config without BSD sed",
+  "commit_url": "https://github.com/jmerhar/devtools/commit/23467c101445cfc196b38479bfa324e99642a78e",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.1%"
+      }
+    },
+    {
+      "name": "Shell (bats under kcov)",
+      "path": "shell",
+      "metrics": {
+        "line": "98.7%"
+      }
+    },
+    {
+      "name": "Python (pytest)",
+      "path": "python",
+      "metrics": {
+        "line": "99.2%"
+      }
+    },
+    {
+      "name": "frontend-config (JavaScript)",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
