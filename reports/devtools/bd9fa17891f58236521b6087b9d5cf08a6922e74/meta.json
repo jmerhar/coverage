@@ -1,0 +1,38 @@
+{
+  "project": "devtools",
+  "sha": "bd9fa17891f58236521b6087b9d5cf08a6922e74",
+  "short_sha": "bd9fa17891",
+  "committed_at": "2026-12-02T15:45:51Z",
+  "message": "chore: release 1.10.1",
+  "commit_url": "https://github.com/jmerhar/devtools/commit/bd9fa17891f58236521b6087b9d5cf08a6922e74",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.1%"
+      }
+    },
+    {
+      "name": "Shell (bats under kcov)",
+      "path": "shell",
+      "metrics": {
+        "line": "98.7%"
+      }
+    },
+    {
+      "name": "Python (pytest)",
+      "path": "python",
+      "metrics": {
+        "line": "99.2%"
+      }
+    },
+    {
+      "name": "frontend-config (JavaScript)",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
