@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "1f8a134d7888c05ac9bc8a0b8e5604493d1817ed",
+  "short_sha": "1f8a134d78",
+  "committed_at": "2026-12-02T02:25:51Z",
+  "message": "chore(deps): bump jigkit in /backend in the backend group (#6)",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/1f8a134d7888c05ac9bc8a0b8e5604493d1817ed",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
