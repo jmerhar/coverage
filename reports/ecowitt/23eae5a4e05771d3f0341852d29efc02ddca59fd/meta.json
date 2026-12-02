@@ -1,0 +1,57 @@
+{
+  "project": "ecowitt",
+  "sha": "23eae5a4e05771d3f0341852d29efc02ddca59fd",
+  "short_sha": "23eae5a4e0",
+  "committed_at": "2026-12-02T14:40:11Z",
+  "message": "style: describe the notifications and Grafana pages, lay out the settings, and link Grafana's provisioning docs",
+  "commit_url": "https://github.com/jmerhar/ecowitt/commit/23eae5a4e05771d3f0341852d29efc02ddca59fd",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "96.5%"
+      }
+    },
+    {
+      "name": "Core (Python)",
+      "path": "core",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Collector (Python)",
+      "path": "collector",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Dashboard API (Python)",
+      "path": "dashboard",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Dashboard pages (TypeScript)",
+      "path": "web",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "92.0%"
+      }
+    },
+    {
+      "name": "Collector page scripts (JavaScript)",
+      "path": "pages",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
