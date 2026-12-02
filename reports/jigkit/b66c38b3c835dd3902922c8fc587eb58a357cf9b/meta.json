@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "b66c38b3c835dd3902922c8fc587eb58a357cf9b",
+  "short_sha": "b66c38b3c8",
+  "committed_at": "2026-12-02T19:24:38Z",
+  "message": "chore: give the template check uv, which a rendered app's make venv needs",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/b66c38b3c835dd3902922c8fc587eb58a357cf9b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.3%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
