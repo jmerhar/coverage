@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "031db2598073a36f7047313efcb7eebc4624627d",
+  "short_sha": "031db25980",
+  "committed_at": "2026-12-02T14:32:41Z",
+  "message": "style: wrap the restart comment within the line limit",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/031db2598073a36f7047313efcb7eebc4624627d",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
