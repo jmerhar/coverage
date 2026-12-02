@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "375be4952b4c3671992b15238532d7b4b83000ff",
+  "short_sha": "375be4952b",
+  "committed_at": "2026-12-02T15:25:31Z",
+  "message": "chore: move the backend and image to Python 3.15",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/375be4952b4c3671992b15238532d7b4b83000ff",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
