@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "e68392717abf4d5529bf0fd8bd4d264fbe8b1dcc",
+  "short_sha": "e68392717a",
+  "committed_at": "2026-12-02T14:25:26Z",
+  "message": "fix: name stalled tuya streams by their device, not its id",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/e68392717abf4d5529bf0fd8bd4d264fbe8b1dcc",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
