@@ -1,0 +1,57 @@
+{
+  "project": "ecowitt",
+  "sha": "3d0346213146b80200ed3ab7a29fc4f7e289f22e",
+  "short_sha": "3d03462131",
+  "committed_at": "2026-12-02T13:25:02Z",
+  "message": "refactor: keep the Grafana page to the files the station writes and the notification token",
+  "commit_url": "https://github.com/jmerhar/ecowitt/commit/3d0346213146b80200ed3ab7a29fc4f7e289f22e",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "96.5%"
+      }
+    },
+    {
+      "name": "Core (Python)",
+      "path": "core",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Collector (Python)",
+      "path": "collector",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Dashboard API (Python)",
+      "path": "dashboard",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Dashboard pages (TypeScript)",
+      "path": "web",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "92.0%"
+      }
+    },
+    {
+      "name": "Collector page scripts (JavaScript)",
+      "path": "pages",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
