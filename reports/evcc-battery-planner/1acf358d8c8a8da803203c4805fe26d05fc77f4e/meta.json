@@ -1,0 +1,25 @@
+{
+  "project": "evcc-battery-planner",
+  "sha": "1acf358d8c8a8da803203c4805fe26d05fc77f4e",
+  "short_sha": "1acf358d8c",
+  "committed_at": "2026-12-02T15:46:39Z",
+  "message": "chore: take the Python version from .python-version via devtools",
+  "commit_url": "https://github.com/jmerhar/evcc-battery-planner/commit/1acf358d8c8a8da803203c4805fe26d05fc77f4e",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.5%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.5%",
+        "branch": "98.3%"
+      }
+    }
+  ]
+}
