@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "c63fee2262100c6cafbb305042719da3c5345b20",
+  "short_sha": "c63fee2262",
+  "committed_at": "2026-12-02T14:30:40Z",
+  "message": "fix: an alert restored after a restart is cleared only after a completed round",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/c63fee2262100c6cafbb305042719da3c5345b20",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
