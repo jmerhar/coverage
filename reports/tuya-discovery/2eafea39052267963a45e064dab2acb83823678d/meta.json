@@ -1,0 +1,23 @@
+{
+  "project": "tuya-discovery",
+  "sha": "2eafea39052267963a45e064dab2acb83823678d",
+  "short_sha": "2eafea3905",
+  "committed_at": "2026-12-03T20:45:31Z",
+  "message": "fix: stop the loop on SIGTERM",
+  "commit_url": "https://github.com/jmerhar/tuya-discovery/commit/2eafea39052267963a45e064dab2acb83823678d",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%"
+      }
+    },
+    {
+      "name": "Tests (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%"
+      }
+    }
+  ]
+}
