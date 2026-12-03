@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "6cf77c8c04627e299b8ca12e1a01362b50acf37c",
+  "short_sha": "6cf77c8c04",
+  "committed_at": "2026-12-03T21:29:13Z",
+  "message": "fix: keep each Tuya device's progress across restarts, so a device already down still stalls",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/6cf77c8c04627e299b8ca12e1a01362b50acf37c",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
