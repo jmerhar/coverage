@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "0da90270f6a87a253bd5e9ffb538057e91632c89",
+  "short_sha": "0da90270f6",
+  "committed_at": "2026-12-03T19:25:24Z",
+  "message": "Merge pull request #5 from jmerhar/real-price-decision-tests",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/0da90270f6a87a253bd5e9ffb538057e91632c89",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
