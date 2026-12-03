@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "30536331180fea8db67d8c4e266227bc08146589",
+  "short_sha": "3053633118",
+  "committed_at": "2026-12-03T16:42:52Z",
+  "message": "Merge pull request #3 from jmerhar/fix-reminder-block-in-progress",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/30536331180fea8db67d8c4e266227bc08146589",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
