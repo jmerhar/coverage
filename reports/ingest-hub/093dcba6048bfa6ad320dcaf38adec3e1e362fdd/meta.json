@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "093dcba6048bfa6ad320dcaf38adec3e1e362fdd",
+  "short_sha": "093dcba604",
+  "committed_at": "2026-12-03T18:58:27Z",
+  "message": "fix: run ingest-hub under tini, so a stop does not wait for worker threads",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/093dcba6048bfa6ad320dcaf38adec3e1e362fdd",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
