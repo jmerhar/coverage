@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "c582f46ceee0c8d10f9b7ae8ba1fcf92b2504a7a",
+  "short_sha": "c582f46cee",
+  "committed_at": "2026-12-03T20:45:53Z",
+  "message": "fix: pause half a second between Tuya connection attempts",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/c582f46ceee0c8d10f9b7ae8ba1fcf92b2504a7a",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
