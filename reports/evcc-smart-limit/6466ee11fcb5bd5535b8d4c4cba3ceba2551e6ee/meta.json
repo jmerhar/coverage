@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "6466ee11fcb5bd5535b8d4c4cba3ceba2551e6ee",
+  "short_sha": "6466ee11fc",
+  "committed_at": "2026-12-03T21:56:17Z",
+  "message": "Merge pull request #6 from jmerhar/cheapest-urgent-hours",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/6466ee11fcb5bd5535b8d4c4cba3ceba2551e6ee",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
