@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "b6e6e7588922c396ec627307eccb5f329f2b8584",
+  "short_sha": "b6e6e75889",
+  "committed_at": "2026-12-03T20:46:00Z",
+  "message": "fix: bound each local Tuya read to seconds, and stop at an unreachable device",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/b6e6e7588922c396ec627307eccb5f329f2b8584",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.7%"
+      }
+    }
+  ]
+}
