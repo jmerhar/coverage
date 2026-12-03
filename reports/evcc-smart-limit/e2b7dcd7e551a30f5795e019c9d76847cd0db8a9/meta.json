@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "e2b7dcd7e551a30f5795e019c9d76847cd0db8a9",
+  "short_sha": "e2b7dcd7e5",
+  "committed_at": "2026-12-03T18:55:36Z",
+  "message": "Merge pull request #4 from jmerhar/harden-reminders",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/e2b7dcd7e551a30f5795e019c9d76847cd0db8a9",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
