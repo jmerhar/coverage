@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "51df410e0727e3ef8a303da3b77ede0adb752c5f",
+  "short_sha": "51df410e07",
+  "committed_at": "2026-12-03T22:44:50Z",
+  "message": "Merge pull request #8 from jmerhar/readme-review",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/51df410e0727e3ef8a303da3b77ede0adb752c5f",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
