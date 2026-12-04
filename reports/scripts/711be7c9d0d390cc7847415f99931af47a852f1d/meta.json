@@ -1,0 +1,23 @@
+{
+  "project": "scripts",
+  "sha": "711be7c9d0d390cc7847415f99931af47a852f1d",
+  "short_sha": "711be7c9d0",
+  "committed_at": "2026-12-04T14:20:53Z",
+  "message": "fix(db-backup): remove verify's throwaway containers with their volumes",
+  "commit_url": "https://github.com/jmerhar/scripts/commit/711be7c9d0d390cc7847415f99931af47a852f1d",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "94.9%"
+      }
+    },
+    {
+      "name": "Shell scripts (bash)",
+      "path": "scripts",
+      "metrics": {
+        "line": "94.9%"
+      }
+    }
+  ]
+}
