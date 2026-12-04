@@ -1,0 +1,23 @@
+{
+  "project": "scripts",
+  "sha": "0d7da3f48a8463d532e058e0d243cbe1de1fccdc",
+  "short_sha": "0d7da3f48a",
+  "committed_at": "2026-12-04T14:37:20Z",
+  "message": "fix(ci): install apt-utils before building the APT index",
+  "commit_url": "https://github.com/jmerhar/scripts/commit/0d7da3f48a8463d532e058e0d243cbe1de1fccdc",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "94.9%"
+      }
+    },
+    {
+      "name": "Shell scripts (bash)",
+      "path": "scripts",
+      "metrics": {
+        "line": "94.9%"
+      }
+    }
+  ]
+}
