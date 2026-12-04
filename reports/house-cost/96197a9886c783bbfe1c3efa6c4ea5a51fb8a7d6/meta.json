@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "96197a9886c783bbfe1c3efa6c4ea5a51fb8a7d6",
+  "short_sha": "96197a9886",
+  "committed_at": "2026-12-04T15:12:22Z",
+  "message": "chore: regenerate the schema for FastAPI 0.165.1",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/96197a9886c783bbfe1c3efa6c4ea5a51fb8a7d6",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.6%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "85.4%"
+      }
+    }
+  ]
+}
