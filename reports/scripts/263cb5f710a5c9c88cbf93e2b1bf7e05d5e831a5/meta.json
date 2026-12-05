@@ -1,0 +1,23 @@
+{
+  "project": "scripts",
+  "sha": "263cb5f710a5c9c88cbf93e2b1bf7e05d5e831a5",
+  "short_sha": "263cb5f710",
+  "committed_at": "2026-12-05T17:15:15Z",
+  "message": "feat(docker-live-upgrade)!: take tiers from TIER_COMMAND alone",
+  "commit_url": "https://github.com/jmerhar/scripts/commit/263cb5f710a5c9c88cbf93e2b1bf7e05d5e831a5",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "94.9%"
+      }
+    },
+    {
+      "name": "Shell scripts (bash)",
+      "path": "scripts",
+      "metrics": {
+        "line": "94.9%"
+      }
+    }
+  ]
+}
