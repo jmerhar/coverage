@@ -1,0 +1,38 @@
+{
+  "project": "devtools",
+  "sha": "91aade4b1dc505add7cb3bfcb8c04b555f48bcfd",
+  "short_sha": "91aade4b1d",
+  "committed_at": "2026-12-05T15:37:24Z",
+  "message": "chore(deps-dev): bump coverage from 7.17.5 to 7.18.0 (#11)",
+  "commit_url": "https://github.com/jmerhar/devtools/commit/91aade4b1dc505add7cb3bfcb8c04b555f48bcfd",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.1%"
+      }
+    },
+    {
+      "name": "Shell (bats under kcov)",
+      "path": "shell",
+      "metrics": {
+        "line": "98.7%"
+      }
+    },
+    {
+      "name": "Python (pytest)",
+      "path": "python",
+      "metrics": {
+        "line": "99.2%"
+      }
+    },
+    {
+      "name": "frontend-config (JavaScript)",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
