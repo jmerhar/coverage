@@ -1,0 +1,57 @@
+{
+  "project": "ecowitt",
+  "sha": "d85b6a88b9387c5653e2133c0ba54227459d420b",
+  "short_sha": "d85b6a88b9",
+  "committed_at": "2026-12-05T16:46:56Z",
+  "message": "chore(deps): bump jigkit to 0.22.0 in core, the collector and the dashboard API together",
+  "commit_url": "https://github.com/jmerhar/ecowitt/commit/d85b6a88b9387c5653e2133c0ba54227459d420b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "96.5%"
+      }
+    },
+    {
+      "name": "Core (Python)",
+      "path": "core",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Collector (Python)",
+      "path": "collector",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Dashboard API (Python)",
+      "path": "dashboard",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Dashboard pages (TypeScript)",
+      "path": "web",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "92.0%"
+      }
+    },
+    {
+      "name": "Collector page scripts (JavaScript)",
+      "path": "pages",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
