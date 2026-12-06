@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "17cfbf5951653e224c8669887de2198fa2957b6c",
+  "short_sha": "17cfbf5951",
+  "committed_at": "2026-12-06T15:39:19Z",
+  "message": "build(deps): update pydantic requirement in /backend (#8)",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/17cfbf5951653e224c8669887de2198fa2957b6c",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
