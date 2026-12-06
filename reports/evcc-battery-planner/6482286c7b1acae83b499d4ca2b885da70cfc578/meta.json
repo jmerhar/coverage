@@ -1,0 +1,25 @@
+{
+  "project": "evcc-battery-planner",
+  "sha": "6482286c7b1acae83b499d4ca2b885da70cfc578",
+  "short_sha": "6482286c7b",
+  "committed_at": "2026-12-06T12:27:06Z",
+  "message": "docs: add an idea for discharging to the grid on price spikes",
+  "commit_url": "https://github.com/jmerhar/evcc-battery-planner/commit/6482286c7b1acae83b499d4ca2b885da70cfc578",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.5%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.5%",
+        "branch": "98.3%"
+      }
+    }
+  ]
+}
