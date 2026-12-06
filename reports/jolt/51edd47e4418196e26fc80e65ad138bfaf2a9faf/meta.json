@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "51edd47e4418196e26fc80e65ad138bfaf2a9faf",
+  "short_sha": "51edd47e44",
+  "committed_at": "2026-12-06T15:39:38Z",
+  "message": "build(deps): bump tinytuya from 1.21.1 to 1.21.2 in /backend (#6)",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/51edd47e4418196e26fc80e65ad138bfaf2a9faf",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
