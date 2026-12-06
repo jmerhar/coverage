@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "caeff501982e1941c9fed09ae978b9cc9dd4175d",
+  "short_sha": "caeff50198",
+  "committed_at": "2026-12-06T15:41:44Z",
+  "message": "build(deps): update playwright requirement in /backend (#27)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/caeff501982e1941c9fed09ae978b9cc9dd4175d",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
