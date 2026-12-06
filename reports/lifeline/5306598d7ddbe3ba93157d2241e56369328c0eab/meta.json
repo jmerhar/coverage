@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "5306598d7ddbe3ba93157d2241e56369328c0eab",
+  "short_sha": "5306598d7d",
+  "committed_at": "2026-12-06T15:41:40Z",
+  "message": "build(deps): update cryptography requirement in /backend (#28)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/5306598d7ddbe3ba93157d2241e56369328c0eab",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
