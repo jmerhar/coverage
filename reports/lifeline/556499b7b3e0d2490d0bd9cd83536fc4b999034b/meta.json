@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "556499b7b3e0d2490d0bd9cd83536fc4b999034b",
+  "short_sha": "556499b7b3",
+  "committed_at": "2026-12-06T15:41:16Z",
+  "message": "build(deps): bump jigkit from 0.21.0 to 0.22.0 in /backend (#29)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/556499b7b3e0d2490d0bd9cd83536fc4b999034b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
