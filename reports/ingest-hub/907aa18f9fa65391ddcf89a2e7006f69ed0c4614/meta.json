@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "907aa18f9fa65391ddcf89a2e7006f69ed0c4614",
+  "short_sha": "907aa18f9f",
+  "committed_at": "2026-12-06T00:32:00Z",
+  "message": "feat: read the Shelly Pro 3EM over Modbus TCP, with 32-bit floats in register maps",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/907aa18f9fa65391ddcf89a2e7006f69ed0c4614",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    }
+  ]
+}
