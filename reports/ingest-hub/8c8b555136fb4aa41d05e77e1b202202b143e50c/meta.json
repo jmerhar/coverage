@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "8c8b555136fb4aa41d05e77e1b202202b143e50c",
+  "short_sha": "8c8b555136",
+  "committed_at": "2026-12-06T00:04:59Z",
+  "message": "fix: read a local Tuya device as soon as discovery places it, not at the next refresh",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/8c8b555136fb4aa41d05e77e1b202202b143e50c",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    }
+  ]
+}
