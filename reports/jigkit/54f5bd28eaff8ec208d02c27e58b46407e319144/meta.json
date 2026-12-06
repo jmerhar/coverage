@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "54f5bd28eaff8ec208d02c27e58b46407e319144",
+  "short_sha": "54f5bd28ea",
+  "committed_at": "2026-12-06T15:39:55Z",
+  "message": "chore(deps): bump astral-sh/setup-uv from 10.4.1 to 10.4.2 (#8)",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/54f5bd28eaff8ec208d02c27e58b46407e319144",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.3%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
