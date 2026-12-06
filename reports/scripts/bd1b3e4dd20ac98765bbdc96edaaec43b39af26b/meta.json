@@ -1,0 +1,23 @@
+{
+  "project": "scripts",
+  "sha": "bd1b3e4dd20ac98765bbdc96edaaec43b39af26b",
+  "short_sha": "bd1b3e4dd2",
+  "committed_at": "2026-12-06T00:25:22Z",
+  "message": "fix(docker-live-upgrade): harden TIER_COMMAND from an adversarial review",
+  "commit_url": "https://github.com/jmerhar/scripts/commit/bd1b3e4dd20ac98765bbdc96edaaec43b39af26b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "94.9%"
+      }
+    },
+    {
+      "name": "Shell scripts (bash)",
+      "path": "scripts",
+      "metrics": {
+        "line": "94.9%"
+      }
+    }
+  ]
+}
