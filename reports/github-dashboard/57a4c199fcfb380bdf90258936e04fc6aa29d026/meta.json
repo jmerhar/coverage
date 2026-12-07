@@ -1,0 +1,33 @@
+{
+  "project": "github-dashboard",
+  "sha": "57a4c199fcfb380bdf90258936e04fc6aa29d026",
+  "short_sha": "57a4c199fc",
+  "committed_at": "2026-12-07T22:25:27Z",
+  "message": "test: run each page's refresh, and guard the CI chart's axis against no days",
+  "commit_url": "https://github.com/jmerhar/github-dashboard/commit/57a4c199fcfb380bdf90258936e04fc6aa29d026",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "96.8%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "93.6%"
+      }
+    }
+  ]
+}
