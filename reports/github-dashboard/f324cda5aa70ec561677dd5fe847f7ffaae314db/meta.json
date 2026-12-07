@@ -1,0 +1,33 @@
+{
+  "project": "github-dashboard",
+  "sha": "f324cda5aa70ec561677dd5fe847f7ffaae314db",
+  "short_sha": "f324cda5aa",
+  "committed_at": "2026-12-07T19:08:51Z",
+  "message": "chore(release): 0.1.4",
+  "commit_url": "https://github.com/jmerhar/github-dashboard/commit/f324cda5aa70ec561677dd5fe847f7ffaae314db",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "96.8%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
