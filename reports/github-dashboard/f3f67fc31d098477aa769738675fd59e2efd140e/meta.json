@@ -1,0 +1,33 @@
+{
+  "project": "github-dashboard",
+  "sha": "f3f67fc31d098477aa769738675fd59e2efd140e",
+  "short_sha": "f3f67fc31d",
+  "committed_at": "2026-12-07T17:34:51Z",
+  "message": "feat: collect the owner's repositories and show them, with feature switches",
+  "commit_url": "https://github.com/jmerhar/github-dashboard/commit/f3f67fc31d098477aa769738675fd59e2efd140e",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "96.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "93.7%"
+      }
+    }
+  ]
+}
