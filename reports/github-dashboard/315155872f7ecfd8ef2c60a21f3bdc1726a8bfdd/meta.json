@@ -1,0 +1,33 @@
+{
+  "project": "github-dashboard",
+  "sha": "315155872f7ecfd8ef2c60a21f3bdc1726a8bfdd",
+  "short_sha": "315155872f",
+  "committed_at": "2026-12-07T20:20:50Z",
+  "message": "chore: regenerate the API schema for the routes' updated descriptions",
+  "commit_url": "https://github.com/jmerhar/github-dashboard/commit/315155872f7ecfd8ef2c60a21f3bdc1726a8bfdd",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "96.9%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "93.7%"
+      }
+    }
+  ]
+}
