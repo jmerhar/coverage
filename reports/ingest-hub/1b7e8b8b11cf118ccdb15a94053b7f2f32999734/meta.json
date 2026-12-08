@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "1b7e8b8b11cf118ccdb15a94053b7f2f32999734",
+  "short_sha": "1b7e8b8b11",
+  "committed_at": "2026-12-08T18:24:00Z",
+  "message": "chore(deps): bump mypyllant in /backend in the backend group (#7)",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/1b7e8b8b11cf118ccdb15a94053b7f2f32999734",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    }
+  ]
+}
