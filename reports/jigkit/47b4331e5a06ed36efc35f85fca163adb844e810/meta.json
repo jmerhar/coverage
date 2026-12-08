@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "47b4331e5a06ed36efc35f85fca163adb844e810",
+  "short_sha": "47b4331e5a",
+  "committed_at": "2026-12-08T11:03:20Z",
+  "message": "chore(release): 0.23.1",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/47b4331e5a06ed36efc35f85fca163adb844e810",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.4%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
