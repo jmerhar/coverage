@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "afbf9e56acf830977ed564a8dd784749f2d8e219",
+  "short_sha": "afbf9e56ac",
+  "committed_at": "2026-12-08T12:13:31Z",
+  "message": "fix: try other Tuya versions only until one has answered, so a silent device costs one timeout",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/afbf9e56acf830977ed564a8dd784749f2d8e219",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    }
+  ]
+}
