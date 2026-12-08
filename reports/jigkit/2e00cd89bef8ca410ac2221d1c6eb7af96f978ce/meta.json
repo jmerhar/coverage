@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "2e00cd89bef8ca410ac2221d1c6eb7af96f978ce",
+  "short_sha": "2e00cd89be",
+  "committed_at": "2026-12-08T11:32:23Z",
+  "message": "fix: retry_after reads every HTTP date form, refuses other scripts' digits and inverted bounds",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/2e00cd89bef8ca410ac2221d1c6eb7af96f978ce",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.4%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.4%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
