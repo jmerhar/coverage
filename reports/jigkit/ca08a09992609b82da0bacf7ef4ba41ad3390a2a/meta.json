@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "ca08a09992609b82da0bacf7ef4ba41ad3390a2a",
+  "short_sha": "ca08a09992",
+  "committed_at": "2026-12-08T10:55:56Z",
+  "message": "fix: SideServer restarts after stop, and a failed or cancelled start cleans up",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/ca08a09992609b82da0bacf7ef4ba41ad3390a2a",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.4%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
