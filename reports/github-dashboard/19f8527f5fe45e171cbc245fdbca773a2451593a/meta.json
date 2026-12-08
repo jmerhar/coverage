@@ -1,0 +1,33 @@
+{
+  "project": "github-dashboard",
+  "sha": "19f8527f5fe45e171cbc245fdbca773a2451593a",
+  "short_sha": "19f8527f5f",
+  "committed_at": "2026-12-08T16:38:25Z",
+  "message": "feat: keep the log in the data directory, through jigkit's file logging",
+  "commit_url": "https://github.com/jmerhar/github-dashboard/commit/19f8527f5fe45e171cbc245fdbca773a2451593a",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "93.6%"
+      }
+    }
+  ]
+}
