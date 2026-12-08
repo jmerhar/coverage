@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "97976507555ff13ee3f8ad74039f9f174a6caa82",
+  "short_sha": "9797650755",
+  "committed_at": "2026-12-08T10:45:45Z",
+  "message": "chore: start 0.24.0 development",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/97976507555ff13ee3f8ad74039f9f174a6caa82",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.3%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.4%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
