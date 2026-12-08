@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "8a89251de846df44c81d74d65326d7ff7daa24c8",
+  "short_sha": "8a89251de8",
+  "committed_at": "2026-12-08T11:31:36Z",
+  "message": "fix: announce a failing source after two failed attempts, timed from its first failure",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/8a89251de846df44c81d74d65326d7ff7daa24c8",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    }
+  ]
+}
