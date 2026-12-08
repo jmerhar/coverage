@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "3534ea337589a4a5bd5c296a820b7ed40dbe7282",
+  "short_sha": "3534ea3375",
+  "committed_at": "2026-12-08T18:26:26Z",
+  "message": "chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /frontend (#25)",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/3534ea337589a4a5bd5c296a820b7ed40dbe7282",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.6%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "85.4%"
+      }
+    }
+  ]
+}
