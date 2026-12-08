@@ -1,0 +1,33 @@
+{
+  "project": "jigkit",
+  "sha": "32f21581f0847cfc4846f2a21ea0cc8510c00f62",
+  "short_sha": "32f21581f0",
+  "committed_at": "2026-12-08T15:33:29Z",
+  "message": "feat: a rotating log file in the data directory by default, kept a year within a budget",
+  "commit_url": "https://github.com/jmerhar/jigkit/commit/32f21581f0847cfc4846f2a21ea0cc8510c00f62",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "98.4%"
+      }
+    },
+    {
+      "name": "Python package",
+      "path": "python",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.4%"
+      }
+    },
+    {
+      "name": "npm package",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
