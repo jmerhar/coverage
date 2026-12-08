@@ -1,0 +1,33 @@
+{
+  "project": "github-dashboard",
+  "sha": "529824dcd459f1c43fc646a4bf7c9c0ddb2c4a24",
+  "short_sha": "529824dcd4",
+  "committed_at": "2026-12-08T11:13:04Z",
+  "message": "feat: instant updates from a GitHub App's webhook, and pages that follow the collector live",
+  "commit_url": "https://github.com/jmerhar/github-dashboard/commit/529824dcd459f1c43fc646a4bf7c9c0ddb2c4a24",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "93.5%"
+      }
+    }
+  ]
+}
