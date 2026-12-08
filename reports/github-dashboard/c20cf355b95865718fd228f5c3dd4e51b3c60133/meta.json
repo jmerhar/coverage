@@ -1,0 +1,33 @@
+{
+  "project": "github-dashboard",
+  "sha": "c20cf355b95865718fd228f5c3dd4e51b3c60133",
+  "short_sha": "c20cf355b9",
+  "committed_at": "2026-12-08T18:26:03Z",
+  "message": "chore(deps-dev): bump vite from 8.3.5 to 8.4.1 in /frontend (#2)",
+  "commit_url": "https://github.com/jmerhar/github-dashboard/commit/c20cf355b95865718fd228f5c3dd4e51b3c60133",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "93.6%"
+      }
+    }
+  ]
+}
