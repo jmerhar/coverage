@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "e16926ff023f13eacca0a3a3786dcd504b2ff600",
+  "short_sha": "e16926ff02",
+  "committed_at": "2026-12-13T21:34:25Z",
+  "message": "build(deps): update sqlalchemy requirement in /backend (#35)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/e16926ff023f13eacca0a3a3786dcd504b2ff600",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
