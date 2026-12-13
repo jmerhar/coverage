@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "80252abed12dfbda48cd7527f408bee2e824513d",
+  "short_sha": "80252abed1",
+  "committed_at": "2026-12-13T21:34:33Z",
+  "message": "build(deps): update pydantic-settings requirement in /backend (#32)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/80252abed12dfbda48cd7527f408bee2e824513d",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
