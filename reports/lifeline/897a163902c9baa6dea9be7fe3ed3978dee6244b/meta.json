@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "897a163902c9baa6dea9be7fe3ed3978dee6244b",
+  "short_sha": "897a163902",
+  "committed_at": "2026-12-13T21:34:16Z",
+  "message": "build(deps): update fastapi requirement in /backend (#34)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/897a163902c9baa6dea9be7fe3ed3978dee6244b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.3%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
