@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "3ab7c0745913fd27f13fabcee9aca0ead6371dc6",
+  "short_sha": "3ab7c07459",
+  "committed_at": "2026-12-15T01:41:27Z",
+  "message": "chore(deps): update apprise requirement in /backend (#30)",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/3ab7c0745913fd27f13fabcee9aca0ead6371dc6",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.6%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "85.4%"
+      }
+    }
+  ]
+}
