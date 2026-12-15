@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "eaaeac52eae37b20088925d1fd77297df497661d",
+  "short_sha": "eaaeac52ea",
+  "committed_at": "2026-12-15T01:41:55Z",
+  "message": "chore(deps): update anthropic requirement in /backend (#29)",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/eaaeac52eae37b20088925d1fd77297df497661d",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.6%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "85.4%"
+      }
+    }
+  ]
+}
