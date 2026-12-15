@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "45f94d9c8809c0f98ad9d5fdf456637fcb8bdc2c",
+  "short_sha": "45f94d9c88",
+  "committed_at": "2026-12-15T01:42:06Z",
+  "message": "chore(deps): bump jigkit from 0.22.0 to 0.25.1 in /backend (#28)",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/45f94d9c8809c0f98ad9d5fdf456637fcb8bdc2c",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.6%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "85.4%"
+      }
+    }
+  ]
+}
