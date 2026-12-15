@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "26440c6fa17f40f5f1e3b26d26b78ae96b8a1c97",
+  "short_sha": "26440c6fa1",
+  "committed_at": "2026-12-15T01:40:46Z",
+  "message": "build(deps): update httpx2 requirement in /backend (#9)",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/26440c6fa17f40f5f1e3b26d26b78ae96b8a1c97",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
