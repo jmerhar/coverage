@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "b5e3d17e2e0c69afbef5de831215a9c8a2a61351",
+  "short_sha": "b5e3d17e2e",
+  "committed_at": "2026-12-16T02:21:27Z",
+  "message": "chore(deps): update fastapi requirement in /backend (#27)",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/b5e3d17e2e0c69afbef5de831215a9c8a2a61351",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.6%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "85.4%"
+      }
+    }
+  ]
+}
