@@ -1,0 +1,57 @@
+{
+  "project": "ecowitt",
+  "sha": "a5e2f3b9b705ae3e45d6fc417c1042ad50ca7712",
+  "short_sha": "a5e2f3b9b7",
+  "committed_at": "2026-12-17T13:03:56Z",
+  "message": "chore(deps): update fastapi requirement in /collector (#30)",
+  "commit_url": "https://github.com/jmerhar/ecowitt/commit/a5e2f3b9b705ae3e45d6fc417c1042ad50ca7712",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "96.5%"
+      }
+    },
+    {
+      "name": "Core (Python)",
+      "path": "core",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Collector (Python)",
+      "path": "collector",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "99.7%"
+      }
+    },
+    {
+      "name": "Dashboard API (Python)",
+      "path": "dashboard",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Dashboard pages (TypeScript)",
+      "path": "web",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "92.0%"
+      }
+    },
+    {
+      "name": "Collector page scripts (JavaScript)",
+      "path": "pages",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
