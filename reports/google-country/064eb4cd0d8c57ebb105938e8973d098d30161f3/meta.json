@@ -1,0 +1,25 @@
+{
+  "project": "google-country",
+  "sha": "064eb4cd0d8c57ebb105938e8973d098d30161f3",
+  "short_sha": "064eb4cd0d",
+  "committed_at": "2026-12-19T13:32:22Z",
+  "message": "chore: release v0.3.0",
+  "commit_url": "https://github.com/jmerhar/google-country/commit/064eb4cd0d8c57ebb105938e8973d098d30161f3",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    },
+    {
+      "name": "Extension (TypeScript)",
+      "path": "extension",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
