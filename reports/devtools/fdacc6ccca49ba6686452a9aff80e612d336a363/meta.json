@@ -1,0 +1,38 @@
+{
+  "project": "devtools",
+  "sha": "fdacc6ccca49ba6686452a9aff80e612d336a363",
+  "short_sha": "fdacc6ccca",
+  "committed_at": "2026-12-19T12:04:37Z",
+  "message": "chore(deps-dev): bump ruff from 0.17.6 to 0.17.7 (#14)",
+  "commit_url": "https://github.com/jmerhar/devtools/commit/fdacc6ccca49ba6686452a9aff80e612d336a363",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.1%"
+      }
+    },
+    {
+      "name": "Shell (bats under kcov)",
+      "path": "shell",
+      "metrics": {
+        "line": "98.7%"
+      }
+    },
+    {
+      "name": "Python (pytest)",
+      "path": "python",
+      "metrics": {
+        "line": "99.2%"
+      }
+    },
+    {
+      "name": "frontend-config (JavaScript)",
+      "path": "js",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
