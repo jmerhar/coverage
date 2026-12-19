@@ -1,0 +1,25 @@
+{
+  "project": "google-country",
+  "sha": "4e5e82be4e2cea6394936681884d513ad30ecc42",
+  "short_sha": "4e5e82be4e",
+  "committed_at": "2026-12-19T13:32:19Z",
+  "message": "feat: let the country pill get out of the way",
+  "commit_url": "https://github.com/jmerhar/google-country/commit/4e5e82be4e2cea6394936681884d513ad30ecc42",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    },
+    {
+      "name": "Extension (TypeScript)",
+      "path": "extension",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
