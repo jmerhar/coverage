@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "cf98f235afeb33001f0b81b73bbcae92980ad65d",
+  "short_sha": "cf98f235af",
+  "committed_at": "2026-12-20T13:48:51Z",
+  "message": "fix: hold manual limits reliably while the car is unplugged",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/cf98f235afeb33001f0b81b73bbcae92980ad65d",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
