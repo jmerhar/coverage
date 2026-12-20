@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "80fac108285099946b2cb6bc0ae28b6868fd4a34",
+  "short_sha": "80fac10828",
+  "committed_at": "2026-12-20T13:08:42Z",
+  "message": "feat: keep the limit current while the car is unplugged",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/80fac108285099946b2cb6bc0ae28b6868fd4a34",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
