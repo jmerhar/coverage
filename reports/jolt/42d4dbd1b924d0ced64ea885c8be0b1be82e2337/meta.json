@@ -1,0 +1,25 @@
+{
+  "project": "jolt",
+  "sha": "42d4dbd1b924d0ced64ea885c8be0b1be82e2337",
+  "short_sha": "42d4dbd1b9",
+  "committed_at": "2026-12-20T12:15:00Z",
+  "message": "build(deps-dev): update ruff requirement in /backend (#12)",
+  "commit_url": "https://github.com/jmerhar/jolt/commit/42d4dbd1b924d0ced64ea885c8be0b1be82e2337",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
