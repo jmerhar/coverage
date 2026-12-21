@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "6477313d0ff598f71d65e578fd839a26382f8837",
+  "short_sha": "6477313d0f",
+  "committed_at": "2026-12-21T15:19:44Z",
+  "message": "build(deps): update uvicorn requirement in /backend (#38)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/6477313d0ff598f71d65e578fd839a26382f8837",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.6%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
