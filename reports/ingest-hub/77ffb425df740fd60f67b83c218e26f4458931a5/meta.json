@@ -1,0 +1,25 @@
+{
+  "project": "ingest-hub",
+  "sha": "77ffb425df740fd60f67b83c218e26f4458931a5",
+  "short_sha": "77ffb425df",
+  "committed_at": "2026-12-22T13:59:49Z",
+  "message": "chore(deps): bump the backend group in /backend with 2 updates (#9)",
+  "commit_url": "https://github.com/jmerhar/ingest-hub/commit/77ffb425df740fd60f67b83c218e26f4458931a5",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "99.8%"
+      }
+    }
+  ]
+}
