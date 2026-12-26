@@ -1,0 +1,33 @@
+{
+  "project": "dmarc-dashboard",
+  "sha": "c2c220294567a4f5842120e2408eae82c92e5c16",
+  "short_sha": "c2c2202945",
+  "committed_at": "2026-12-26T12:11:47Z",
+  "message": "docs: when to set DNS_SERVERS",
+  "commit_url": "https://github.com/jmerhar/dmarc-dashboard/commit/c2c220294567a4f5842120e2408eae82c92e5c16",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "95.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "90.7%"
+      }
+    }
+  ]
+}
