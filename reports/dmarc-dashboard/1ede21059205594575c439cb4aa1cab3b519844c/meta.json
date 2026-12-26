@@ -1,0 +1,33 @@
+{
+  "project": "dmarc-dashboard",
+  "sha": "1ede21059205594575c439cb4aa1cab3b519844c",
+  "short_sha": "1ede210592",
+  "committed_at": "2026-12-26T11:56:07Z",
+  "message": "fix: group every minor and patch dependency update again",
+  "commit_url": "https://github.com/jmerhar/dmarc-dashboard/commit/1ede21059205594575c439cb4aa1cab3b519844c",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "95.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "90.7%"
+      }
+    }
+  ]
+}
