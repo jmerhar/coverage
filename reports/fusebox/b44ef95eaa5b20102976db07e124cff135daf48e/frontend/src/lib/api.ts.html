@@ -1,0 +1,805 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for src/lib/api.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../prettify.css" />
+    <link rel="stylesheet" href="../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../index.html">All files</a> / <a href="index.html">src/lib</a> api.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">99.31% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>144/145</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">89.28% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>25/28</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">98.43% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>63/64</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">98.97% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>97/98</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a>
+<a name='L215'></a><a href='#L215'>215</a>
+<a name='L216'></a><a href='#L216'>216</a>
+<a name='L217'></a><a href='#L217'>217</a>
+<a name='L218'></a><a href='#L218'>218</a>
+<a name='L219'></a><a href='#L219'>219</a>
+<a name='L220'></a><a href='#L220'>220</a>
+<a name='L221'></a><a href='#L221'>221</a>
+<a name='L222'></a><a href='#L222'>222</a>
+<a name='L223'></a><a href='#L223'>223</a>
+<a name='L224'></a><a href='#L224'>224</a>
+<a name='L225'></a><a href='#L225'>225</a>
+<a name='L226'></a><a href='#L226'>226</a>
+<a name='L227'></a><a href='#L227'>227</a>
+<a name='L228'></a><a href='#L228'>228</a>
+<a name='L229'></a><a href='#L229'>229</a>
+<a name='L230'></a><a href='#L230'>230</a>
+<a name='L231'></a><a href='#L231'>231</a>
+<a name='L232'></a><a href='#L232'>232</a>
+<a name='L233'></a><a href='#L233'>233</a>
+<a name='L234'></a><a href='#L234'>234</a>
+<a name='L235'></a><a href='#L235'>235</a>
+<a name='L236'></a><a href='#L236'>236</a>
+<a name='L237'></a><a href='#L237'>237</a>
+<a name='L238'></a><a href='#L238'>238</a>
+<a name='L239'></a><a href='#L239'>239</a>
+<a name='L240'></a><a href='#L240'>240</a>
+<a name='L241'></a><a href='#L241'>241</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">159x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">236x</span>
+<span class="cline-any cline-yes">1377x</span>
+<span class="cline-any cline-yes">1375x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">97x</span>
+<span class="cline-any cline-yes">97x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">96x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">97x</span>
+<span class="cline-any cline-yes">97x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-yes">236x</span>
+<span class="cline-any cline-yes">236x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">97x</span>
+<span class="cline-any cline-yes">97x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">236x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">23x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">60x</span>
+<span class="cline-any cline-yes">352x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">30x</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">25x</span>
+<span class="cline-any cline-yes">25x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">247x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">247x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">85x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">4x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-yes">8x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">15x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">70x</span>
+<span class="cline-any cline-yes">6x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">/**
+ * The API client. Its types come from the API's own OpenAPI schema (api-types.ts, generated by
+ * `make openapi`), so a changed response shape fails type-checking here instead of at runtime.
+ */
+&nbsp;
+import { ApiClient, ApiError, NOT_AUTHENTICATED, writeHeader } from "@jmerhar/jigkit/api";
+import type { components } from "./api-types";
+&nbsp;
+export { ApiError } from "@jmerhar/jigkit/api";
+&nbsp;
+type Schemas = components["schemas"];
+export type Me = Schemas["Me"];
+export type Passkey = Schemas["PasskeyOut"];
+export type SessionOut = Schemas["SessionOut"];
+export type Site = Schemas["SiteOut"];
+export type SiteIn = Schemas["SiteIn"];
+export type SiteUpdate = Schemas["SiteUpdate"];
+export type SiteDetail = Schemas["SiteDetail"];
+export type Panel = Schemas["PanelDetail"];
+export type CupboardDetail = Schemas["CupboardDetail"];
+export type CupboardIn = Schemas["CupboardIn"];
+export type Sticker = Schemas["StickerOut"];
+export type StickerIn = Schemas["StickerIn"];
+export type Row = Schemas["RowOut"];
+export type Device = Schemas["DeviceDetail"];
+export type SupplyNode = Schemas["NodeDetail"];
+export type PanelIn = Schemas["PanelIn"];
+export type RowIn = Schemas["RowIn"];
+export type DeviceIn = Schemas["DeviceIn"];
+export type NodeIn = Schemas["NodeIn"];
+export type Change = Schemas["ChangeOut"];
+export type Template = Schemas["TemplateOut"];
+export type SiteDocument = Schemas["SiteDocument"];
+export type ImportResult = Schemas["ImportResult"];
+export type TemplateIn = Schemas["TemplateIn"];
+export type Diagram = Schemas["DiagramOut"];
+export type DiagramBox = Schemas["DiagramBox"];
+export type DiagramEdge = Schemas["DiagramEdge"];
+export type DiagramRef = Schemas["DiagramRef"];
+export type DiagramRect = Schemas["DiagramRect"];
+&nbsp;
+/** How many changes a page of a site's history holds. */
+export const CHANGES_PAGE = 50;
+&nbsp;
+/** The header every write carries; the API refuses a write without it. */
+export const WRITE_HEADER = writeHeader("fusebox");
+&nbsp;
+/** The query that carries the site's revision as read. */
+const at = (revision: number) =&gt; `?revision=${revision}`;
+&nbsp;
+/** A place in a request's body, as the API names it: keys and indexes from the top. */
+export type Path = (string | number)[];
+&nbsp;
+/** One field FastAPI could not validate: where it is in the body, and why. */
+export interface FieldProblem {
+  path: Path;
+  message: string;
+}
+&nbsp;
+/**
+ * A refusal with more to it than its code: where in the body the rule is broken (`at`, which an
+ * import's refusals carry), or the fields FastAPI could not validate, for code "invalid".
+ */
+export class Refusal extends ApiError {
+  constructor(
+    status: number,
+    code: string,
+    readonly at: Path | null,
+    readonly fields: FieldProblem[],
+  ) {
+    super(status, code);
+  }
+}
+&nbsp;
+/**
+ * Joins a refusal's code to what else it carries in the reason jigkit's client hands on, which
+ * holds one string; `refusal` takes them apart again. A code never holds this character.
+ */
+const MORE = "\u0000";
+&nbsp;
+/**
+ * `fetcher` with a refusal's `at` carried in its `detail`, as `MORE` and the place as JSON, so it
+ * reaches `refusal` through the client's reason.
+ */
+function placing(fetcher: typeof fetch): typeof fetch {
+  return async (input, init) =&gt; {
+    const response = await fetcher(input, init);
+    if (response.ok) return response;
+    let body: { detail?: unknown; at?: unknown };
+    try {
+      body = await response.clone().json();
+    } catch {
+      return response;
+    }
+    if (typeof body?.detail !== "string" || !Array.isArray(body.at)) return response;
+    const detail = `${body.detail}${MORE}${JSON.stringify({ at: body.at })}`;
+    return new Response(JSON.stringify({ detail }), { status: response.status, statusText: response.statusText, headers: response.headers });
+  };
+}
+&nbsp;
+/** FastAPI's validation errors as the reason "invalid", carrying each field's place and message. */
+function invalid(detail: unknown[]): string {
+  const fields = detail.flatMap((item): FieldProblem[] =&gt; {
+    const { loc, msg } = (item ?? <span class="branch-1 cbranch-no" title="branch not covered" >{}) as { loc?: unknown; msg?: unknown };</span>
+    if (!Array.isArray(loc) || typeof msg !== "string") return [];
+    return [{ path: loc[0] === "body" ? loc.slice(1) : <span class="branch-1 cbranch-no" title="branch not covered" >loc, m</span>essage: msg }];
+  });
+  return `invalid${MORE}${JSON.stringify({ fields })}`;
+}
+&nbsp;
+/** The refusal a reason holds: a Refusal when it carries a place or fields, else left to the client. */
+function refusal(status: number, reason: string): Error | undefined {
+  const [code, more] = reason.split(MORE);
+  if (more === undefined) return undefined;
+  const { at = null, fields = [] } = JSON.parse(more) as { at?: Path | null; fields?: FieldProblem[] };
+  return new Refusal(status, code!, at, fields);
+}
+&nbsp;
+/** One method per endpoint, on jigkit's client: JSON in and out, and failures as ApiError. */
+export class Api extends ApiClient {
+  /**
+   * Called when a request is refused because the session has ended (logged out elsewhere, or
+   * expired), so the app can show its login form.
+   */
+  signedOut: () =&gt; void = () =&gt; undefined;
+&nbsp;
+  constructor(base = "/api", <span class="fstat-no" title="function not covered" ><span class="branch-0 cbranch-no" title="branch not covered" >fetcher: typeof fetch = (.</span>..args) =&gt; <span class="cstat-no" title="statement not covered" >fetch(...args))</span></span> {
+    const self: { api?: Api } = {};
+    super({
+      base,
+      fetcher: placing(fetcher),
+      writeHeader: WRITE_HEADER,
+      invalid,
+      refused: (status, reason) =&gt; {
+        if (status === 401 &amp;&amp; reason === NOT_AUTHENTICATED) self.api?.signedOut();
+        return refusal(status, reason);
+      },
+    });
+    self.api = this;
+  }
+&nbsp;
+  setupState = () =&gt; this.request&lt;Schemas["SetupState"]&gt;("GET", "/setup");
+  setUp = (body: Schemas["SetupIn"]) =&gt; this.request&lt;Me&gt;("POST", "/setup", body);
+  logIn = (login: string, password: string) =&gt; this.request&lt;Me&gt;("POST", "/auth/login", { login, password });
+  logOut = () =&gt; this.request&lt;void&gt;("POST", "/auth/logout");
+  me = () =&gt; this.request&lt;Me&gt;("GET", "/auth/me");
+&nbsp;
+  updateAccount = (body: Schemas["MeUpdate"]) =&gt; this.request&lt;Me&gt;("PUT", "/account", body);
+  changePassword = (current: string, next: string) =&gt;
+    this.request&lt;void&gt;("PUT", "/account/password", { current, new: next });
+&nbsp;
+  passkeys = () =&gt; this.request&lt;Passkey[]&gt;("GET", "/auth/passkeys");
+  passkeyOptions = () =&gt; this.request&lt;Record&lt;string, unknown&gt;&gt;("POST", "/auth/passkeys/options");
+  addPasskey = (label: string, credential: unknown) =&gt;
+    this.request&lt;Passkey&gt;("POST", "/auth/passkeys", { label, credential });
+  removePasskey = (id: number) =&gt; this.request&lt;void&gt;("DELETE", `/auth/passkeys/${id}`);
+  /** The account's logged-in browsers, this one marked `current`. */
+  sessions = () =&gt; this.request&lt;SessionOut[]&gt;("GET", "/auth/sessions");
+  /** Log a browser of the account out. */
+  endSession = (id: number) =&gt; this.request&lt;void&gt;("DELETE", `/auth/sessions/${id}`);
+  passkeyLoginOptions = () =&gt; this.request&lt;Record&lt;string, unknown&gt;&gt;("POST", "/auth/passkey-login/options");
+  passkeyLogIn = (credential: unknown) =&gt; this.request&lt;Me&gt;("POST", "/auth/passkey-login", { credential });
+&nbsp;
+  sites = () =&gt; this.request&lt;Site[]&gt;("GET", "/sites");
+  site = (id: number) =&gt; this.request&lt;SiteDetail&gt;("GET", `/sites/${id}`);
+  /** A new site: its name, and any settings that are not to take the API's defaults. */
+  createSite = (body: Pick&lt;SiteIn, "name"&gt; &amp; Partial&lt;SiteIn&gt;) =&gt; this.request&lt;Site&gt;("POST", "/sites", body);
+  /** Change a site's settings, from the revision read; refused with `site_changed` if it moved on. */
+  updateSite = (id: number, body: SiteUpdate) =&gt; this.request&lt;Site&gt;("PUT", `/sites/${id}`, body);
+  deleteSite = (id: number) =&gt; this.request&lt;void&gt;("DELETE", `/sites/${id}`);
+  /** A site's single-line diagram, laid out by the API. */
+  diagram = (id: number) =&gt; this.request&lt;Diagram&gt;("GET", `/sites/${id}/diagram`);
+  /** The whole site as a document, which imports as a copy of it. */
+  exportSite = (id: number) =&gt; this.request&lt;SiteDocument&gt;("GET", `/sites/${id}/export`);
+  /** A new site from an exported document. */
+  importSite = (document: SiteDocument) =&gt; this.request&lt;ImportResult&gt;("POST", "/sites/import", document);
+  /** A new site from the prototype's data file, by its text; the API names it when `name` is left out. */
+  importPrototype = (text: string, name?: string) =&gt;
+    this.request&lt;ImportResult&gt;("POST", "/sites/import/prototype", name ? { text, name } : { text });
+  /** A site's changes, newest first, CHANGES_PAGE at a time: the next page is those before the last one's id. */
+  changes = (siteId: number, before?: number) =&gt;
+    this.request&lt;Change[]&gt;("GET", `/sites/${siteId}/changes?limit=${CHANGES_PAGE}${before === undefined ? "" : `&amp;before=${before}`}`);
+  /** The changes undo would revert next, newest first, up to a page of them; empty when nothing is left to undo. */
+  nextUndo = (siteId: number) =&gt; this.request&lt;Change[]&gt;("GET", `/sites/${siteId}/undo?limit=${CHANGES_PAGE}`);
+  /**
+   * Revert the site's newest batch of changes not yet undone, from the site at `revision`;
+   * answers its changes, marked undone. Refused with `site_changed` when the site moved on since.
+   */
+  undo = (siteId: number, revision: number) =&gt; this.request&lt;Change[]&gt;("POST", `/sites/${siteId}/undo${at(revision)}`);
+  /** The changes redo would bring back next, newest first, up to a page of them; empty when there are none. */
+  nextRedo = (siteId: number) =&gt; this.request&lt;Change[]&gt;("GET", `/sites/${siteId}/redo?limit=${CHANGES_PAGE}`);
+  /**
+   * Bring back the batch of changes undone last, from the site at `revision`; answers its
+   * changes. Refused with `nothing_to_redo` when there is none, or something changed since.
+   */
+  redo = (siteId: number, revision: number) =&gt; this.request&lt;Change[]&gt;("POST", `/sites/${siteId}/redo${at(revision)}`);
+  templates = () =&gt; this.request&lt;Template[]&gt;("GET", "/templates");
+  /** A new sticker template; refused with `template_does_not_fit` when its labels overflow the page. */
+  createTemplate = (body: TemplateIn) =&gt; this.request&lt;Template&gt;("POST", "/templates", body);
+  /** A changed sticker template, refused like a new one. */
+  updateTemplate = (id: number, body: TemplateIn) =&gt; this.request&lt;Template&gt;("PUT", `/templates/${id}`, body);
+  /** Delete a sticker template; refused with `template_in_use` while a site has it as its default. */
+  deleteTemplate = (id: number) =&gt; this.request&lt;void&gt;("DELETE", `/templates/${id}`);
+&nbsp;
+  // Every write to a site's cupboards, stickers, panels, rows, devices and nodes carries the
+  // site's revision as read,
+  // and is refused with `site_changed` if the site has changed since.
+  createPanel = (siteId: number, body: PanelIn, revision: number) =&gt;
+    this.request&lt;Panel&gt;("POST", `/sites/${siteId}/panels${at(revision)}`, body);
+  updatePanel = (id: number, body: PanelIn, revision: number) =&gt; this.request&lt;Panel&gt;("PUT", `/panels/${id}${at(revision)}`, body);
+  deletePanel = (id: number, revision: number) =&gt; this.request&lt;void&gt;("DELETE", `/panels/${id}${at(revision)}`);
+  /** Put a cupboard's panels in the order of `ids`, which names each of them once. */
+  orderPanels = (cupboardId: number, ids: number[], revision: number) =&gt;
+    this.request&lt;unknown&gt;("PUT", `/cupboards/${cupboardId}/panels/order${at(revision)}`, { ids });
+  updateCupboard = (id: number, body: CupboardIn, revision: number) =&gt;
+    this.request&lt;unknown&gt;("PUT", `/cupboards/${id}${at(revision)}`, body);
+  deleteCupboard = (id: number, revision: number) =&gt; this.request&lt;void&gt;("DELETE", `/cupboards/${id}${at(revision)}`);
+  /** Put a site's cupboards in the order of `ids`, which names each of them once. */
+  orderCupboards = (siteId: number, ids: number[], revision: number) =&gt;
+    this.request&lt;unknown&gt;("PUT", `/sites/${siteId}/cupboards/order${at(revision)}`, { ids });
+  createSticker = (cupboardId: number, body: StickerIn, revision: number) =&gt;
+    this.request&lt;Sticker&gt;("POST", `/cupboards/${cupboardId}/stickers${at(revision)}`, body);
+  updateSticker = (id: number, body: StickerIn, revision: number) =&gt;
+    this.request&lt;Sticker&gt;("PUT", `/stickers/${id}${at(revision)}`, body);
+  deleteSticker = (id: number, revision: number) =&gt; this.request&lt;void&gt;("DELETE", `/stickers/${id}${at(revision)}`);
+  createRow = (panelId: number, body: RowIn, revision: number) =&gt; this.request&lt;Row&gt;("POST", `/panels/${panelId}/rows${at(revision)}`, body);
+  updateRow = (id: number, body: RowIn, revision: number) =&gt; this.request&lt;Row&gt;("PUT", `/rows/${id}${at(revision)}`, body);
+  deleteRow = (id: number, revision: number) =&gt; this.request&lt;void&gt;("DELETE", `/rows/${id}${at(revision)}`);
+  /** Put a panel's rows in the order of `ids`, which names each of them once. */
+  orderRows = (panelId: number, ids: number[], revision: number) =&gt;
+    this.request&lt;unknown&gt;("PUT", `/panels/${panelId}/rows/order${at(revision)}`, { ids });
+  createDevice = (siteId: number, body: DeviceIn, revision: number) =&gt;
+    this.request&lt;Device&gt;("POST", `/sites/${siteId}/devices${at(revision)}`, body);
+  updateDevice = (id: number, body: DeviceIn, revision: number) =&gt; this.request&lt;Device&gt;("PUT", `/devices/${id}${at(revision)}`, body);
+  deleteDevice = (id: number, revision: number) =&gt; this.request&lt;void&gt;("DELETE", `/devices/${id}${at(revision)}`);
+  createNode = (siteId: number, body: NodeIn, revision: number) =&gt;
+    this.request&lt;SupplyNode&gt;("POST", `/sites/${siteId}/nodes${at(revision)}`, body);
+  updateNode = (id: number, body: NodeIn, revision: number) =&gt; this.request&lt;SupplyNode&gt;("PUT", `/nodes/${id}${at(revision)}`, body);
+  deleteNode = (id: number, revision: number) =&gt; this.request&lt;void&gt;("DELETE", `/nodes/${id}${at(revision)}`);
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-12-26T13:01:19.266Z
+            </div>
+        <script src="../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../sorter.js"></script>
+        <script src="../../block-navigation.js"></script>
+    </body>
+</html>
+    

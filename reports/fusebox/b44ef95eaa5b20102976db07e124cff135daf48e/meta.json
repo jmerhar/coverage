@@ -1,0 +1,33 @@
+{
+  "project": "fusebox",
+  "sha": "b44ef95eaa5b20102976db07e124cff135daf48e",
+  "short_sha": "b44ef95eaa",
+  "committed_at": "2026-12-26T13:02:18Z",
+  "message": "chore(deps-dev): update httpx requirement in /backend (#13)",
+  "commit_url": "https://github.com/jmerhar/fusebox/commit/b44ef95eaa5b20102976db07e124cff135daf48e",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.7%",
+        "branch": "86.8%"
+      }
+    }
+  ]
+}
