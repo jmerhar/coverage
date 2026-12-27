@@ -1,0 +1,33 @@
+{
+  "project": "dmarc-dashboard",
+  "sha": "21c9738dcc1380a4c6b3a092d3fc754d81b7bb01",
+  "short_sha": "21c9738dcc",
+  "committed_at": "2026-12-27T20:35:02Z",
+  "message": "fix: the fetcher stops at once on SIGTERM",
+  "commit_url": "https://github.com/jmerhar/dmarc-dashboard/commit/21c9738dcc1380a4c6b3a092d3fc754d81b7bb01",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "95.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "90.7%"
+      }
+    }
+  ]
+}
