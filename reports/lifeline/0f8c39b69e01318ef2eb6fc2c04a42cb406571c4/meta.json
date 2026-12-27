@@ -1,0 +1,33 @@
+{
+  "project": "lifeline",
+  "sha": "0f8c39b69e01318ef2eb6fc2c04a42cb406571c4",
+  "short_sha": "0f8c39b69e",
+  "committed_at": "2026-12-27T13:17:03Z",
+  "message": "build(deps-dev): update ruff requirement in /backend (#43)",
+  "commit_url": "https://github.com/jmerhar/lifeline/commit/0f8c39b69e01318ef2eb6fc2c04a42cb406571c4",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.5%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.6%"
+      }
+    },
+    {
+      "name": "Frontend (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "94.4%"
+      }
+    }
+  ]
+}
