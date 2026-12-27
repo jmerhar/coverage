@@ -1,0 +1,25 @@
+{
+  "project": "evcc-smart-limit",
+  "sha": "57f04c6e7a3c3b27e8564129471756869be1f77b",
+  "short_sha": "57f04c6e7a",
+  "committed_at": "2026-12-27T13:19:56Z",
+  "message": "chore(deps): bump jigkit from 0.25.1 to 0.27.0 in /backend (#11)",
+  "commit_url": "https://github.com/jmerhar/evcc-smart-limit/commit/57f04c6e7a3c3b27e8564129471756869be1f77b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    }
+  ]
+}
