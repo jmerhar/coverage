@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "3b02344dbe077cd2f977aa189aef13fd732945fb",
+  "short_sha": "3b02344dbe",
+  "committed_at": "2026-12-28T12:14:42Z",
+  "message": "feat: let households give the bank account they are paid at",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/3b02344dbe077cd2f977aa189aef13fd732945fb",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.7%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "85.4%"
+      }
+    }
+  ]
+}
