@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "92f844dfb4f70c1388563e18ddfa96945a9bd057",
+  "short_sha": "92f844dfb4",
+  "committed_at": "2026-12-28T17:32:30Z",
+  "message": "refactor: move to Svelte 5.63's class attribute and declaration tags",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/92f844dfb4f70c1388563e18ddfa96945a9bd057",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.1%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.7%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "84.6%"
+      }
+    }
+  ]
+}
