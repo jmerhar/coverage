@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "26d1abcc03da1a2ff625eefc179b4c96e7715385",
+  "short_sha": "26d1abcc03",
+  "committed_at": "2026-12-28T12:33:30Z",
+  "message": "chore(release): 1.5.0",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/26d1abcc03da1a2ff625eefc179b4c96e7715385",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.7%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "85.5%"
+      }
+    }
+  ]
+}
