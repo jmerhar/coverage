@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "497851919ab818856891ee52d986bd44ba29c724",
+  "short_sha": "497851919a",
+  "committed_at": "2026-12-28T16:40:09Z",
+  "message": "chore(deps-dev): update reportlab requirement in /backend (#34)",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/497851919ab818856891ee52d986bd44ba29c724",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.7%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.7%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "85.5%"
+      }
+    }
+  ]
+}
