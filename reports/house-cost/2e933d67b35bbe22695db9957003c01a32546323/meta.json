@@ -1,0 +1,33 @@
+{
+  "project": "house-cost",
+  "sha": "2e933d67b35bbe22695db9957003c01a32546323",
+  "short_sha": "2e933d67b3",
+  "committed_at": "2026-12-30T14:20:29Z",
+  "message": "chore(deps-dev): bump minimatch from 11.0.10 to 11.0.31 in /frontend (#39)",
+  "commit_url": "https://github.com/jmerhar/house-cost/commit/2e933d67b35bbe22695db9957003c01a32546323",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "89.1%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "99.9%",
+        "branch": "98.7%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "84.6%"
+      }
+    }
+  ]
+}
