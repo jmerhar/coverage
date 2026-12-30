@@ -1,0 +1,25 @@
+{
+  "project": "google-country",
+  "sha": "aa26591f16abee27ac1500efd242e2a1a37050b0",
+  "short_sha": "aa26591f16",
+  "committed_at": "2026-12-30T14:18:49Z",
+  "message": "chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 (#9)",
+  "commit_url": "https://github.com/jmerhar/google-country/commit/aa26591f16abee27ac1500efd242e2a1a37050b0",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    },
+    {
+      "name": "Extension (TypeScript)",
+      "path": "extension",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "97.3%"
+      }
+    }
+  ]
+}
