@@ -1,0 +1,33 @@
+{
+  "project": "fusebox",
+  "sha": "0efc82c8ad4f11163cd5c7a8f27f334cc7dd2330",
+  "short_sha": "0efc82c8ad",
+  "committed_at": "2026-12-31T14:33:14Z",
+  "message": "chore(deps-dev): bump minimatch from 11.0.13 to 11.0.31 in /frontend (#16)",
+  "commit_url": "https://github.com/jmerhar/fusebox/commit/0efc82c8ad4f11163cd5c7a8f27f334cc7dd2330",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.7%",
+        "branch": "86.8%"
+      }
+    }
+  ]
+}
