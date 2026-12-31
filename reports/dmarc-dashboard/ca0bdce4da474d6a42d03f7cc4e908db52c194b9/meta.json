@@ -1,0 +1,33 @@
+{
+  "project": "dmarc-dashboard",
+  "sha": "ca0bdce4da474d6a42d03f7cc4e908db52c194b9",
+  "short_sha": "ca0bdce4da",
+  "committed_at": "2026-12-31T14:32:38Z",
+  "message": "chore(deps-dev): bump vite from 8.3.5 to 8.4.6 in /frontend (#8)",
+  "commit_url": "https://github.com/jmerhar/dmarc-dashboard/commit/ca0bdce4da474d6a42d03f7cc4e908db52c194b9",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "95.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "90.7%"
+      }
+    }
+  ]
+}
