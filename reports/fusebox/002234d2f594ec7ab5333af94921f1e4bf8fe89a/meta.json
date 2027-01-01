@@ -1,0 +1,33 @@
+{
+  "project": "fusebox",
+  "sha": "002234d2f594ec7ab5333af94921f1e4bf8fe89a",
+  "short_sha": "002234d2f5",
+  "committed_at": "2027-01-01T14:58:46Z",
+  "message": "chore(deps): update uvicorn requirement in /backend (#19)",
+  "commit_url": "https://github.com/jmerhar/fusebox/commit/002234d2f594ec7ab5333af94921f1e4bf8fe89a",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.7%",
+        "branch": "86.8%"
+      }
+    }
+  ]
+}
