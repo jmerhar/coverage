@@ -1,0 +1,45 @@
+{
+  "project": "sweetspot-android",
+  "sha": "853aebcc26f76432867520beaf270ecd6424cb7b",
+  "short_sha": "853aebcc26",
+  "committed_at": "2027-01-01T12:51:22Z",
+  "message": "chore(data): refresh all-in tariff feeds",
+  "commit_url": "https://github.com/jmerhar/sweetspot-android/commit/853aebcc26f76432867520beaf270ecd6424cb7b",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "98.0%",
+        "branch": "85.7%",
+        "instruction": "97.9%"
+      }
+    },
+    {
+      "name": "shared",
+      "path": "shared",
+      "metrics": {
+        "line": "98.1%",
+        "branch": "91.2%",
+        "instruction": "97.8%"
+      }
+    },
+    {
+      "name": "app",
+      "path": "app",
+      "metrics": {
+        "line": "98.2%",
+        "branch": "78.9%",
+        "instruction": "98.4%"
+      }
+    },
+    {
+      "name": "wear",
+      "path": "wear",
+      "metrics": {
+        "line": "95.4%",
+        "branch": "71.2%",
+        "instruction": "93.1%"
+      }
+    }
+  ]
+}
