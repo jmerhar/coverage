@@ -1,0 +1,33 @@
+{
+  "project": "dmarc-dashboard",
+  "sha": "548495bee802bcdd27a6d9245a0a0583839ef139",
+  "short_sha": "548495bee8",
+  "committed_at": "2027-01-01T14:58:21Z",
+  "message": "chore(deps): bump jigkit in /backend in the backend group (#10)",
+  "commit_url": "https://github.com/jmerhar/dmarc-dashboard/commit/548495bee802bcdd27a6d9245a0a0583839ef139",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "95.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "90.7%"
+      }
+    }
+  ]
+}
