@@ -1,0 +1,33 @@
+{
+  "project": "fusebox",
+  "sha": "d2a2afae8ae4651c1a943f748f024f302a0a66f0",
+  "short_sha": "d2a2afae8a",
+  "committed_at": "2027-01-01T14:59:04Z",
+  "message": "chore(deps): update alembic requirement in /backend (#17)",
+  "commit_url": "https://github.com/jmerhar/fusebox/commit/d2a2afae8ae4651c1a943f748f024f302a0a66f0",
+  "reports": [
+    {
+      "name": "total",
+      "metrics": {
+        "line": "99.8%",
+        "branch": "89.6%"
+      }
+    },
+    {
+      "name": "Backend (Python)",
+      "path": "backend",
+      "metrics": {
+        "line": "100.0%",
+        "branch": "100.0%"
+      }
+    },
+    {
+      "name": "Interface (TypeScript)",
+      "path": "frontend",
+      "metrics": {
+        "line": "99.7%",
+        "branch": "86.8%"
+      }
+    }
+  ]
+}
